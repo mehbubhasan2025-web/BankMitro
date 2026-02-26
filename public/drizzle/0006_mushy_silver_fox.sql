@@ -1,0 +1,1 @@
+ALTER TABLE `commission_slabs` ADD `type` enum('commission','surcharge') DEFAULT 'commission' NOT NULL;

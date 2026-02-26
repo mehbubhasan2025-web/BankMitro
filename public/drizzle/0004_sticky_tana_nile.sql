@@ -1,0 +1,2 @@
+ALTER TABLE `commission_slabs` MODIFY COLUMN `user_role` enum('super_admin','admin','distributor','retailer') NOT NULL;--> statement-breakpoint
+ALTER TABLE `users` MODIFY COLUMN `role` enum('super_admin','admin','distributor','retailer') NOT NULL DEFAULT 'retailer';

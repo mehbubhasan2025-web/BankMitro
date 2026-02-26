@@ -1,0 +1,2 @@
+ALTER TABLE `commission_slabs` MODIFY COLUMN `service_type` enum('aeps_withdrawal','aeps_balance','aeps_ministatement','aeps_aadhaar_pay','dmt','bbps','cms','recharge','dth','pancard') NOT NULL;--> statement-breakpoint
+ALTER TABLE `commission_slabs` ADD `operator` varchar(100);

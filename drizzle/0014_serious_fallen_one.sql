@@ -1,0 +1,1 @@
+ALTER TABLE `public_messages` ADD `brand_id` int;

@@ -1,0 +1,7 @@
+-L [error opening dir]
+3 [error opening dir]
+-I [error opening dir]
+node_modules|dist|build|.git [error opening dir]
+--dirsfirst [error opening dir]
+
+0 directories, 0 files
